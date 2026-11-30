@@ -63,11 +63,14 @@
     text-align: start;
     word-break: normal;
     overflow-wrap: anywhere;
+    cursor: pointer;
+    transition: 500ms;
 }
 .page-leaderboard .board .user button:hover {
-    background-color: var(--color-background-hover);
+    background-color: var(--color-primary-transparent);
+    box-shadow: 0px 0px 10rem -10rem var(--color-primary-dark) , 0px 0px 0.25rem var(--color-primary) inset, 0px 0px 1rem var(--color-shadow);
     color: var(--color-on-background-hover);
-    cursor: pointer;
+    transition: 500ms;
 }
 .page-leaderboard .board .user.active button {
     background-color: var(--color-primary);
