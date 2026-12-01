@@ -1,0 +1,18 @@
+{
+    "id": 65765662,
+    "name": "iS",
+    "author": "Grenate",
+    "creators": [],
+    "verifier": "shadowkattz",
+    "verification": "https://youtu.be/pvTuCKMdlxk",
+    "percentToQualify": 56,
+    "password": "Free to Copy",
+    "records": [
+       {
+            "user": "maxiorthefurry",
+            "link": "youtube.com/watch?v=YRtf95fwscw&feature=youtu.be",
+            "hz": 144,
+            "percent": 100
+        }
+    ]
+}

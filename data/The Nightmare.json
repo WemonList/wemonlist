@@ -7,7 +7,7 @@
     "verification": "https://youtu.be/YEGqnvNR3CY",
     "percentToQualify": "100",
     "password": "",
-    "records": [    
+    "records": [
         {
             "user": "SpaceUS",
             "link": "https://medal.tv/games/geometry-dash/clips/nnYh8Nc4P7uqNecXl?invite=cr-MSxIaHYsNDQzMTY2NzM0",
@@ -25,6 +25,68 @@
             "link": "https://youtu.be/ied4p0j67kw",
             "percent": 100,
             "hz": 240
+        },
+                {
+            "user": "JordanPD",
+            "link": "https://www.tiktok.com/@jordanpolydash/video/7580779554977959190",
+            "percent": 100,
+            "hz": 120
+        },
+        {
+            "user": "Amatteroftimeisaoty",
+            "link": "https://www.youtube.com/watch?v=LBWRUMzk4dc",
+            "hz": 60,
+            "percent": 100
+
+        },
+        {
+            "user": "Sxoul",
+            "link": "https://www.youtube.com/watch?v=Iy_EcG0TB80",
+            "hz": 360,
+            "percent": 100
+
+        },
+        {
+            "user": "Bebr1ch",
+            "link": "https://drive.google.com/drive/folders/1zNYjU4Wtzt4QWSBBSgTzmUOsZLsGrFSI",
+            "hz": 360,
+            "percent": 100
+        },
+        {
+            "user": "happiguy47",
+            "link": "https://www.youtube.com/watch?v=ZMdK9oq1K-E",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "spaceCANADA",
+            "link": "https://vt.tiktok.com/ZSaLS5u1J/",
+            "hz": 360,
+            "percent": 100
+        },
+        {
+            "user": "arkmoarlz",
+            "link": "https://youtu.be/NNZ_w0Mw8so",
+            "hz": 120,
+            "percent": 100
+        },
+        {
+            "user": "Remklix",
+            "link": "https://www.youtube.com/watch?v=WQEUAm6dNvU",
+            "hz": 360,
+            "percent": 100
+        },
+        {
+            "user": "ThePaperGuy",
+            "link": "https://www.youtube.com/watch?v=ITHqCJ0GNKE",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "Sunsixgd",
+            "link": "https://www.tiktok.com/@sunsix01/video/7619047969865682184?_r=1&_t=ZS-94pjuTx0r6l",
+            "hz": 120,
+            "percent": 100
         }
     ]
 }
